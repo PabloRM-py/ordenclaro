@@ -3,7 +3,7 @@
 Web de OrdenClaro: https://pablorm-py.github.io/ordenclaro/
 
 - **Subrayalex**: extensión de Chrome para subrayar, anotar y repasar la legislación consolidada del BOE.
-- **Plantillas gratis** para Excel y Google Sheets: Planificador de Oposiciones y Presupuesto Mensual. Se descargan desde la sección «Releases» de este repositorio.
+- **Plantillas gratis** para Excel y Google Sheets: Planificador de Oposiciones y Presupuesto Mensual. Se descargan desde la web.
 
 Contacto: riveiramurcia@gmail.com
 
